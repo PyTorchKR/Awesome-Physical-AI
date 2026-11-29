@@ -616,3 +616,43 @@
   - bimanual-manipulation
   - diffusion
   - foundation-model
+- id: imfpo
+  name: iMFPO
+  org: Peking University
+  year: 2026
+  description_en: iMFPO is a one-step generative policy optimization framework designed
+    for efficient embodied control. It features decoupled velocity learning and drift-aware
+    velocity alignment to bridge the gap between instantaneous-velocity supervision
+    and interval-averaged action generation. By eliminating iterative flow integration,
+    the method achieves significant reduction in action-generation latency across
+    quadruped and humanoid platforms.
+  description_ko: iMFPO는 효율적인 embodied control을 위해 설계된 one-step 생성형 정책 최적화 프레임워크입니다.
+    순간 속도 학습과 drift-aware 속도 정렬을 분리하여 순간 속도 감독과 구간 평균 행동 생성 간의 격차를 해소합니다. 반복적인 flow
+    integration을 제거하여 quadruped 및 humanoid 플랫폼 전반에서 행동 생성 지연 시간을 크게 줄입니다.
+  github_url: https://github.com/AIGeeksGroup/iMFPO
+  paper_url: https://arxiv.org/abs/2611.33922
+  hf_url: ''
+  project_url: https://aigeeksgroup.github.io/iMFPO
+  categories:
+  - locomotion
+  - whole-body
+  hardware:
+  - humanoid
+  - quadruped
+  - biped
+  learning:
+  - RL
+  - diffusion
+  framework: []
+  communication: []
+  stats:
+    github_stars: 0
+    github_forks: 0
+    hf_downloads: 0
+    last_updated: '2026-11-29'
+  added_date: '2026-11-29'
+  tags:
+  - flow-matching
+  - one-step-generation
+  - policy-optimization
+  - velocity-alignment
