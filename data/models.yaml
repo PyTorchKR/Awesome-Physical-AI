@@ -616,3 +616,40 @@
   - bimanual-manipulation
   - diffusion
   - foundation-model
+- id: langsteer
+  name: LangSteer
+  org: MIT
+  year: 2026
+  description_en: LangSteer is an inference-time steering framework that decouples
+    semantic task specification from low-level motion generation in generative policies.
+    It uses a vision-language model to convert natural language instructions into
+    3D value maps and injects their gradients into the policy's denoising loop. This
+    enables flexible instruction adaptation without requiring policy retraining or
+    fine-tuning.
+  description_ko: LangSteer는 생성 정책에서 의미적 태스크 명시와 저수준 모션 생성을 분리하는 추론 시간 스티어링 프레임워크입니다.
+    비전 언어 모델을 사용하여 자연어 지시어를 3D 밸류 맵으로 변환하고, 해당 맵의 그래디언트를 정책의 디노이징 루프에 주입합니다. 이를 통해
+    정책의 재학습이나 파인튜닝 없이도 유연한 지시어 적응이 가능합니다.
+  github_url: https://github.com/MIT-CLEAR-Lab/LangSteer
+  paper_url: https://arxiv.org/abs/2612.04646
+  hf_url: ''
+  project_url: ''
+  categories:
+  - manipulation
+  hardware:
+  - manipulator
+  learning:
+  - diffusion
+  framework:
+  - pytorch
+  communication: []
+  stats:
+    github_stars: 0
+    github_forks: 0
+    hf_downloads: 0
+    last_updated: '2026-12-06'
+  added_date: '2026-12-06'
+  tags:
+  - inference-time-steering
+  - vision-language-model
+  - value-maps
+  - policy-adaptation
