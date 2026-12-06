@@ -616,3 +616,44 @@
   - bimanual-manipulation
   - diffusion
   - foundation-model
+- id: cue-vla
+  name: CUE-VLA
+  org: Zhejiang University
+  year: 2026
+  description_en: CUE-VLA is a lightweight vision-language-action framework that couples
+    adaptive query reuse with grounded refinement to achieve efficient and reliable
+    manipulation. It utilizes explicit target-reference binding, geometry-structured
+    latent plans, and a neural query gate to bypass the full policy and reduce control-step
+    latency.
+  description_ko: CUE-VLA는 적응형 쿼리 재사용과 grounded refinement를 결합하여 효율적이고 신뢰할 수 있는 조작을
+    수행하는 경량 vision-language-action 프레임워크입니다. 명시적 target-reference binding, geometry-structured
+    latent plans, neural query gate를 사용하여 전체 정책을 우회하고 제어 지연 시간을 줄입니다.
+  github_url: https://github.com/chelseaalex/CUEVLA
+  paper_url: https://arxiv.org/abs/2612.01383
+  benchmarks:
+    LIBERO_Spatial: 0.984
+    LIBERO_Object: 0.996
+    LIBERO_Goal: 0.966
+    LIBERO_Long: 0.95
+  hf_url: ''
+  project_url: ''
+  categories:
+  - manipulation
+  hardware:
+  - manipulator
+  learning:
+  - VLA
+  - IL
+  framework:
+  - pytorch
+  communication: []
+  stats:
+    github_stars: 0
+    github_forks: 0
+    hf_downloads: 0
+    last_updated: '2026-12-06'
+  added_date: '2026-12-06'
+  tags:
+  - vision-language-action
+  - query-reuse
+  - latent-plans
