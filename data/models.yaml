@@ -616,3 +616,41 @@
   - bimanual-manipulation
   - diffusion
   - foundation-model
+- id: latch-vla
+  name: LATCH-VLA
+  org: Zhejiang University
+  year: 2026
+  description_en: LATCH-VLA is a closed-loop vision-language-action framework that
+    connects structured historical evidence to object-specific action conditions for
+    memory-dependent manipulation. It leverages a frozen VideoJev model to score event
+    hypotheses while using visual tracking and event-origin checks to ground evidence
+    in current object identities. Dual-stream goal tokens and target-contrastive learning
+    further ensure that action predictions remain sensitive to the selected target.
+  description_ko: LATCH-VLA는 메모리 의존적 조작을 위해 구조화된 과거 이벤트를 객체별 액션 조건에 연결하는 폐루프 비전-언어-액션
+    프레임워크입니다. 동결된 VideoJev 모델을 활용하여 이벤트 가설을 채점하고 시각적 추적 및 이벤트 원점 검증을 통해 증거를 현재 객체
+    정체성에 접지합니다. 듀얼 스트림 골 토큰과 타겟 대조 학습을 통해 액션 예측이 선택된 타겟에 민감하게 반응하도록 보장합니다.
+  github_url: https://github.com/chelseaalex/LATCH-VLA
+  paper_url: https://arxiv.org/abs/2612.01416
+  hf_url: ''
+  project_url: ''
+  categories:
+  - manipulation
+  hardware:
+  - manipulator
+  learning:
+  - VLA
+  - IL
+  framework:
+  - pytorch
+  communication: []
+  stats:
+    github_stars: 0
+    github_forks: 0
+    hf_downloads: 0
+    last_updated: '2026-12-06'
+  added_date: '2026-12-06'
+  tags:
+  - vision-language-action
+  - video-memory
+  - dual-stream-goal-tokens
+  - target-contrastive-learning
