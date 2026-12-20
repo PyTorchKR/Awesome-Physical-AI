@@ -701,3 +701,44 @@
   - robotics-transformer
   - FiLM
   - discrete action tokenization
+- id: maestro
+  name: MAESTRO
+  org: University of Pennsylvania
+  year: 2025
+  description_en: MAESTRO uses a vision-language model as a coding agent that writes
+    robot programs with a curated library of perception, planning and control tools,
+    instead of training an end-to-end policy. Its orchestration harness packages multi-step
+    procedures into callable tools and runs a plan-act-replan loop with visual and
+    execution feedback to verify outcomes and recover from failures. Without new teleoperation
+    data or a VLA tool, it matches or surpasses state-of-the-art VLA models zero-shot
+    in tabletop comparisons and also performs mobile manipulation tasks.
+  description_ko: MAESTRO는 end-to-end 정책을 학습하는 대신, VLM을 코딩 에이전트로 사용해 perception, planning,
+    control 툴 라이브러리를 호출하는 로봇 프로그램을 작성하고 실행하는 시스템입니다. orchestration harness가 여러 단계의
+    인식·동작 절차를 호출 가능한 툴로 묶고, 시각 및 실행 피드백을 활용한 plan-act-replan 루프로 결과를 검증하고 실패에서 복구합니다.
+    새로운 원격조작 데이터나 VLA 툴 없이도 테이블탑 비교에서 최신 VLA 모델과 대등하거나 더 나은 zero-shot 성능을 보였고, 모바일
+    매니퓰레이션 태스크도 수행합니다.
+  github_url: https://github.com/penn-pal-lab/maestro
+  paper_url: https://arxiv.org/abs/2511.00917
+  hf_url: ''
+  project_url: https://maestro-robot.github.io/
+  categories:
+  - manipulation
+  - navigation
+  hardware:
+  - manipulator
+  - mobile
+  learning: []
+  framework:
+  - pytorch
+  communication: []
+  stats:
+    github_stars: 0
+    github_forks: 0
+    hf_downloads: 0
+    last_updated: '2026-12-20'
+  added_date: '2026-12-20'
+  tags:
+  - vision-language-model
+  - coding-agent
+  - zero-shot
+  - mobile-manipulation
