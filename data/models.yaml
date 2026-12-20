@@ -616,3 +616,47 @@
   - bimanual-manipulation
   - diffusion
   - foundation-model
+- id: imfpo
+  name: iMFPO
+  org: Peking University
+  year: 2026
+  description_en: iMFPO is a one-step generative policy optimization framework for
+    embodied control that improves Mean Flow Policy Optimization. A shared interval-conditioned
+    actor learns instantaneous velocity for reward-driven policy optimization and
+    interval-averaged velocity for direct action generation, while drift-aware velocity
+    alignment (JVP-corrected velocity regression) and a frozen PPO teacher guide training.
+    At inference it generates actions in a single step without iterative flow integration,
+    cutting action-generation latency on Go2 from 15.57 ms to 0.41 ms versus 64-step
+    RFPO.
+  description_ko: iMFPO는 Mean Flow Policy Optimization을 개선한 embodied control용 one-step
+    생성형 정책 최적화 프레임워크입니다. 하나의 interval-conditioned actor가 보상 기반 정책 최적화를 위한 순간 속도와 액션
+    생성을 위한 구간 평균 속도를 함께 학습하고, JVP 보정 속도 회귀 기반의 drift-aware velocity alignment와 고정된
+    PPO teacher가 학습에 기여합니다. 추론 시에는 반복적인 flow 적분 없이 한 번에 액션을 생성해, Go2에서 64-step RFPO
+    대비 액션 생성 지연을 15.57ms에서 0.41ms로 줄였습니다.
+  github_url: https://github.com/AIGeeksGroup/iMFPO
+  paper_url: https://arxiv.org/abs/2611.33922
+  hf_url: https://huggingface.co/AIGeeksGroup/iMFPO
+  project_url: https://aigeeksgroup.github.io/iMFPO
+  categories:
+  - locomotion
+  - navigation
+  hardware:
+  - humanoid
+  - quadruped
+  learning:
+  - RL
+  - diffusion
+  framework:
+  - pytorch
+  communication: []
+  stats:
+    github_stars: 0
+    github_forks: 0
+    hf_downloads: 0
+    last_updated: '2026-12-20'
+  added_date: '2026-12-20'
+  tags:
+  - flow-matching
+  - one-step-generation
+  - policy-optimization
+  - velocity-alignment
