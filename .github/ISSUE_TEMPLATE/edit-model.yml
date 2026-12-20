@@ -35,6 +35,7 @@ body:
         - "dial — DIAL"
         - "rdt-1b — RDT-1B"
         - "imfpo — iMFPO"
+        - "rt-1 — RT-1"
         # AUTOGEN:models:end
     validations:
       required: true
