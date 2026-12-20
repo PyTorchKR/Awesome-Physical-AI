@@ -616,3 +616,46 @@
   - bimanual-manipulation
   - diffusion
   - foundation-model
+- id: waymark
+  name: WayMark
+  org: Amazon
+  year: 2026
+  description_en: WayMark is a milestone-based reward framework for online reinforcement
+    learning in long-horizon vision-language-action policies. It utilizes LLMs to
+    decompose instructions into subtasks and dependencies, providing reliable credit
+    assignment through predicate checks or visual detectors. Experiments on RoboCasa365
+    and LIBERO-Long demonstrate significant performance improvements over standard
+    terminal-reward baselines.
+  description_ko: WayMark는 장기 비전-언어-행동 정책의 온라인 강화학습을 위한 마일스톤 기반 보상 프레임워크입니다. LLM을
+    사용하여 지시사항을 하위 작업과 종속성으로 분해하고, 술어 검증이나 시각적 탐지기를 통해 신뢰할 수 있는 크레딧 할당을 제공합니다. RoboCasa365
+    및 LIBERO-Long에서의 실험을 통해 기존의 터미널 보상 베이스라인 대비 유의미한 성능 향상을 보여줍니다.
+  github_url: https://github.com/amazon-science/WayMark
+  paper_url: https://arxiv.org/abs/2609.36352
+  benchmarks:
+    LIBERO_Spatial: 0.969
+    LIBERO_Object: 0.973
+    LIBERO_Goal: 0.9
+    LIBERO_Long: 0.965
+  hf_url: ''
+  project_url: ''
+  categories:
+  - manipulation
+  hardware:
+  - manipulator
+  learning:
+  - VLA
+  - RL
+  framework:
+  - pytorch
+  communication: []
+  stats:
+    github_stars: 0
+    github_forks: 0
+    hf_downloads: 0
+    last_updated: '2026-12-20'
+  added_date: '2026-12-20'
+  tags:
+  - vision-language-action
+  - reinforcement-learning
+  - long-horizon
+  - reward-shaping
