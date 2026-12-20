@@ -616,3 +616,41 @@
   - bimanual-manipulation
   - diffusion
   - foundation-model
+- id: freestrike
+  name: FreeStrike
+  org: Peking University
+  year: 2026
+  description_en: FreeStrike is a reinforcement learning framework that trains humanoid
+    robots for complex badminton tasks by jointly optimizing whole-body balance, approach
+    trajectories, and outgoing-shot accuracy. The system decomposes objectives into
+    a posture-flexible balance reward, a descending flight window approach reward,
+    and a conditional outgoing-shot reward. It demonstrates robust performance across
+    both simulated court returns and real-world hardware sessions.
+  description_ko: FreeStrike은 전신 균형, 접근 궤적, 그리고 타구 정확도를 공동으로 최적화하여 휴머노이드 로봇이 복잡한 배드민턴
+    태스크를 수행할 수 있도록 학습시키는 강화학습 프레임워크입니다. 이 시스템은 목적 함수를 유연한 자세 균형 보상, 하강 비행 구간 접근 보상,
+    그리고 조건부 타구 보상으로 세분화합니다. 시뮬레이션된 코트 리턴과 실제 하드웨어 세션 모두에서 강건한 성능을 입증합니다.
+  github_url: https://github.com/ailab-pku/BadmintonLab-Motion
+  paper_url: https://arxiv.org/abs/2612.26546
+  hf_url: ''
+  project_url: ''
+  categories:
+  - manipulation
+  - locomotion
+  - whole-body
+  hardware:
+  - humanoid
+  learning:
+  - RL
+  - sim2real
+  framework: []
+  communication: []
+  stats:
+    github_stars: 0
+    github_forks: 0
+    hf_downloads: 0
+    last_updated: '2026-12-20'
+  added_date: '2026-12-20'
+  tags:
+  - whole-body-control
+  - reinforcement-learning
+  - humanoid-robotics
