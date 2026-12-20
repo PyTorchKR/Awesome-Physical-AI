@@ -3,10 +3,10 @@
 > 🤖 Physical AI (Robotics & Embodied AI) 분야의 오픈소스 모델, 데이터셋, 시뮬레이터를 체계적으로 정리한 큐레이션 리스트.
 > A curated list of open-source models, datasets, and simulators for Physical AI (Robotics & Embodied AI).
 
-[![Models](https://img.shields.io/badge/Models-18-blue)](https://pytorchkr.github.io/Awesome-Physical-AI)
+[![Models](https://img.shields.io/badge/Models-19-blue)](https://pytorchkr.github.io/Awesome-Physical-AI)
 [![Datasets](https://img.shields.io/badge/Datasets-11-green)](https://pytorchkr.github.io/Awesome-Physical-AI)
 [![Simulators](https://img.shields.io/badge/Simulators-11-purple)](https://pytorchkr.github.io/Awesome-Physical-AI)
-[![Organizations](https://img.shields.io/badge/Organizations-36-orange)](https://pytorchkr.github.io/Awesome-Physical-AI)
+[![Organizations](https://img.shields.io/badge/Organizations-37-orange)](https://pytorchkr.github.io/Awesome-Physical-AI)
 [![Updated](https://img.shields.io/badge/Updated-2026-12-20-lightgrey)](https://github.com/PyTorchKR/Awesome-Physical-AI)
 [![Dashboard](https://img.shields.io/badge/🌐_Dashboard-Live-brightgreen)](https://pytorchkr.github.io/Awesome-Physical-AI)
 
@@ -48,6 +48,7 @@
 | [DIAL](https://github.com/xpeng-robotics/DIAL) | The University of Hong Kong / XPENG Robotics | 2026 | manipulation | manipulator, humanoid | VLA, IL, diffusion, world_model | 112 | [📄](https://arxiv.org/abs/2603.29844) [🤗](https://huggingface.co/xpeng-robotics/DIAL_checkpoints) |
 | [iMFPO](https://github.com/AIGeeksGroup/iMFPO) | Peking University | 2026 | locomotion, navigation | humanoid, quadruped | RL, diffusion | 0 | [📄](https://arxiv.org/abs/2611.33922) [🤗](https://huggingface.co/AIGeeksGroup/iMFPO) |
 | [RT-1](https://github.com/google-research/robotics_transformer) | Robotics at Google / Everyday Robots | 2022 | manipulation, navigation | manipulator, mobile | IL | 0 | [📄](https://arxiv.org/abs/2212.06817)  |
+| [MAESTRO](https://github.com/penn-pal-lab/maestro) | University of Pennsylvania | 2025 | manipulation, navigation | manipulator, mobile |  | 0 | [📄](https://arxiv.org/abs/2511.00917)  |
 
 ---
 
