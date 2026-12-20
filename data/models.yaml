@@ -616,3 +616,46 @@
   - bimanual-manipulation
   - diffusion
   - foundation-model
+- id: bayesian-rua
+  name: Bayesian-RUA
+  org: HKUST
+  year: 2026
+  description_en: Bayesian-RUA is a posterior-guided epistemic control layer designed
+    for robot-use agents operating physical manipulators under depth calibration drift
+    and sensor noise. It combines zero-training unified primitives like active wrist
+    verification and local GP-UCB grasp search with optional KL-anchored Bayesian
+    Advantage-Weighted Regression for open-weight backbones.
+  description_ko: Bayesian-RUA는 depth calibration drift와 sensor noise 환경에서 physical
+    manipulator를 제어하는 robot-use agent를 위한 posterior-guided epistemic control layer입니다.
+    Active wrist verification 및 local GP-UCB grasp search 같은 zero-training unified
+    primitive와 open-weight backbone을 위한 KL-anchored Bayesian Advantage-Weighted Regression을
+    결합합니다.
+  github_url: https://github.com/DataArcTech/Bayesian-RUA
+  paper_url: https://arxiv.org/abs/2612.22791
+  benchmarks:
+    LIBERO_Spatial: 1.0
+    LIBERO_Object: 1.0
+    LIBERO_Goal: 0.333
+    LIBERO_Long: 0.667
+  hf_url: ''
+  project_url: ''
+  categories:
+  - manipulation
+  hardware:
+  - manipulator
+  learning:
+  - RL
+  framework:
+  - pytorch
+  communication: []
+  stats:
+    github_stars: 0
+    github_forks: 0
+    hf_downloads: 0
+    last_updated: '2026-12-20'
+  added_date: '2026-12-20'
+  tags:
+  - epistemic-control
+  - bayesian-optimization
+  - grasp-search
+  - vision-language-models
