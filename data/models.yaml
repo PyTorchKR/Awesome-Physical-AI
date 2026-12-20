@@ -660,3 +660,44 @@
   - one-step-generation
   - policy-optimization
   - velocity-alignment
+- id: rt-1
+  name: RT-1
+  org: Robotics at Google / Everyday Robots
+  year: 2022
+  description_en: RT-1 (Robotics Transformer 1) is a 35M-parameter Transformer policy
+    that maps camera images and natural-language instructions to discretized arm and
+    base actions. Images are tokenized by a FiLM-conditioned EfficientNet and compressed
+    with TokenLearner, letting the model run at 3 Hz on real mobile manipulators.
+    Trained on ~130k real-world demonstrations covering 700+ tasks, collected over
+    17 months with 13 robots, it showed that a single high-capacity model keeps improving
+    with data size and diversity in real-world robot control.
+  description_ko: RT-1(Robotics Transformer 1)은 카메라 이미지와 자연어 지시를 입력받아 이산화된 팔, 베이스
+    액션을 출력하는 35M 파라미터 Transformer 정책입니다. FiLM 조건부 EfficientNet으로 이미지를 토큰화하고 TokenLearner로
+    토큰 수를 압축해, 실제 모바일 매니퓰레이터에서 3Hz로 동작합니다. 13대의 로봇으로 17개월간 수집한 약 13만 개의 실제 시연(700개
+    이상의 태스크)으로 학습해, 단일 고용량 모델이 데이터 규모와 다양성에 따라 일반화 성능이 확장됨을 보였습니다.
+  github_url: https://github.com/google-research/robotics_transformer
+  paper_url: https://arxiv.org/abs/2212.06817
+  hf_url: ''
+  project_url: https://robotics-transformer1.github.io/
+  categories:
+  - manipulation
+  - navigation
+  hardware:
+  - manipulator
+  - mobile
+  learning:
+  - IL
+  framework:
+  - tensorflow
+  communication:
+  - other
+  stats:
+    github_stars: 0
+    github_forks: 0
+    hf_downloads: 0
+    last_updated: '2026-12-20'
+  added_date: '2026-12-20'
+  tags:
+  - robotics-transformer
+  - FiLM
+  - discrete action tokenization
