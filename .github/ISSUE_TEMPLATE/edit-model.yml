@@ -37,6 +37,7 @@ body:
         - "imfpo — iMFPO"
         - "rt-1 — RT-1"
         - "maestro — MAESTRO"
+        - "w-wam — W-WAM"
         # AUTOGEN:models:end
     validations:
       required: true

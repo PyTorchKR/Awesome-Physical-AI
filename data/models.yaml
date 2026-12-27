@@ -742,3 +742,45 @@
   - coding-agent
   - zero-shot
   - mobile-manipulation
+- id: w-wam
+  name: W-WAM
+  org: Peking University / NUS
+  year: 2026
+  description_en: W-WAM is a world action model that predicts future frames during
+    training and generates robot actions directly from current observations at inference.
+    Paired with a flow-matching action expert, it demonstrates superior performance
+    over vision-language-action models across multiple simulation benchmarks and real-world
+    tasks.
+  description_ko: W-WAM은 학습 중에 미래 프레임을 예측하고 추론 시 현재 관측에서 직접 로봇 액션을 생성하는 world action
+    model입니다. flow-matching action expert와 결합되어 여러 시뮬레이션 벤치마크와 실제 환경 작업에서 vision-language-action
+    모델보다 우수한 성능을 보여줍니다.
+  github_url: https://github.com/iPPLab/WAM-vs-VLA
+  paper_url: https://arxiv.org/abs/2612.41454
+  benchmarks:
+    LIBERO_Spatial: 0.974
+    LIBERO_Object: 0.994
+    LIBERO_Goal: 0.966
+    LIBERO_Long: 0.958
+  hf_url: ''
+  project_url: ''
+  categories:
+  - manipulation
+  hardware:
+  - manipulator
+  learning:
+  - VLA
+  - diffusion
+  - world_model
+  framework:
+  - pytorch
+  communication: []
+  stats:
+    github_stars: 0
+    github_forks: 0
+    hf_downloads: 0
+    last_updated: '2026-12-27'
+  added_date: '2026-12-27'
+  tags:
+  - flow-matching
+  - world-action-model
+  - vision-language-action
