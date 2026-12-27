@@ -742,3 +742,40 @@
   - coding-agent
   - zero-shot
   - mobile-manipulation
+- id: dreamtamer
+  name: DreamTamer
+  org: SJTU
+  year: 2026
+  description_en: DreamTamer is an action-conditioned world model post-training framework
+    that addresses trajectory instability by focusing optimization on outcome-determining
+    early denoising steps. It combines visual similarity with a motion-aware reward
+    to prevent the suppression of arm motion and improve future prediction reliability
+    for robot policy learning.
+  description_ko: DreamTamer는 결과 결정적인 초기 노이즈 제거 단계에 최적화를 집중하여 궤적 불안정성을 해결하는 행동 조건부
+    월드 모델 후학습 프레임워크입니다. 시각적 유사성과 모션 인식 보상을 결합하여 로봇 팔 움직임의 억제를 방지하고 로봇 정책 학습을 위한 미래
+    예측 신뢰성을 향상시킵니다.
+  github_url: https://github.com/robbyant-research/DreamTamer
+  paper_url: https://arxiv.org/abs/2612.39173
+  hf_url: ''
+  project_url: ''
+  categories:
+  - manipulation
+  - locomotion
+  hardware:
+  - manipulator
+  - mobile
+  learning:
+  - RL
+  - world_model
+  framework:
+  - pytorch
+  communication: []
+  stats:
+    github_stars: 0
+    github_forks: 0
+    hf_downloads: 0
+    last_updated: '2026-12-27'
+  added_date: '2026-12-27'
+  tags:
+  - action-conditioned
+  - reinforcement-learning
