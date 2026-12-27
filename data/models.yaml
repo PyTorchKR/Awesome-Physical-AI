@@ -742,3 +742,41 @@
   - coding-agent
   - zero-shot
   - mobile-manipulation
+- id: energyflow
+  name: EnergyFlow
+  org: SJTU
+  year: 2026
+  description_en: EnergyFlow unifies generative action modeling with inverse reinforcement
+    learning by parameterizing a scalar energy function whose gradient forms the denoising
+    score. By constraining the learned field to be conservative, the framework recovers
+    expert rewards and provides stable reward signals for downstream reinforcement
+    learning without adversarial training. It achieves state-of-the-art imitation
+    performance across various robotic manipulation tasks.
+  description_ko: EnergyFlow는 기울기가 디노이징 스코어인 스칼라 에너지 함수를 파라미터화하여 생성적 행동 모델링과 역강화학습을
+    통합합니다. 학습된 필드가 보존적이도록 제약함으로써 적대적 학습 없이 전문가 보상을 복구하고 다운스트림 강화학습을 위한 안정적인 보상 신호를
+    제공합니다. 다양한 로봇 조작 작업에서 최첨단 모방 성능을 달성합니다.
+  github_url: https://github.com/sotaagi/EnergyFlow
+  paper_url: https://arxiv.org/abs/2605.00623
+  hf_url: ''
+  project_url: ''
+  categories:
+  - manipulation
+  hardware:
+  - manipulator
+  learning:
+  - RL
+  - diffusion
+  framework:
+  - pytorch
+  communication: []
+  stats:
+    github_stars: 0
+    github_forks: 0
+    hf_downloads: 0
+    last_updated: '2026-12-27'
+  added_date: '2026-12-27'
+  tags:
+  - inverse-reinforcement-learning
+  - energy-based-models
+  - score-matching
+  - diffusion-policies
