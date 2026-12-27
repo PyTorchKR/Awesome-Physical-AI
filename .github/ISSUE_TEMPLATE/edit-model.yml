@@ -37,6 +37,7 @@ body:
         - "imfpo — iMFPO"
         - "rt-1 — RT-1"
         - "maestro — MAESTRO"
+        - "energyflow — EnergyFlow"
         # AUTOGEN:models:end
     validations:
       required: true
